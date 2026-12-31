@@ -1,32 +1,31 @@
 {
-    "name": "YouTube for Apple TV",
-    "identifier": "io.github.gnanten.youtube.tvos",
-    "subtitle": "Custom compiled YouTube for Apple TV.",
-    "iconURL": "",
-    "tintColor": "#FF0000",
-    "website": "",
-    "apps": [
-      {
-        "name": "YouTube",
-        "bundleIdentifier": "io.github.gnanten.youtube",
-        "developerName": "gnanten",
-        "subtitle": "Custom compiled YouTube for Apple TV.",
-        "iconURL": "",
-        "tintColor": "#FF0000",
-        "localizedDescription": "Custom compiled YouTube app for tvOS.",
-        "category": "entertainment",
-        "versions": [
-          {
-            "version": "4.54.01",
-            "buildVersion": "4.54.01",
-            "date": "2026-12-26T11:22:00Z",
-            "downloadURL": "https://raw.githubusercontent.com/gnanten/atv-altstore-sources/main/YouTube.ipa",
-            "size": 42467328,
-            "minOSVersion": "17.0"
-          }
-        ]
-      }
-    ],
-    "news": []
-  }
-  
+  "name": "YouTube for Apple TV",
+  "identifier": "io.github.gnanten.youtube.tvos",
+  "subtitle": "Custom compiled YouTube for Apple TV.",
+  "iconURL": "",
+  "tintColor": "#FF0000",
+  "website": "",
+  "apps": [
+    {
+      "name": "YouTube",
+      "bundleIdentifier": "io.github.gnanten.youtube",
+      "developerName": "gnanten",
+      "subtitle": "Custom compiled YouTube for Apple TV.",
+      "iconURL": "",
+      "tintColor": "#FF0000",
+      "localizedDescription": "Custom compiled YouTube app for tvOS.",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "4.54.01",
+          "buildVersion": "20261231.3",
+          "date": "2026-12-31T03:35:49Z",
+          "downloadURL": "https://raw.githubusercontent.com/gnanten/atv-altstore-sources/main/YouTube.ipa",
+          "size": 42512221,
+          "minOSVersion": "17.0"
+        }
+      ]
+    }
+  ],
+  "news": []
+}

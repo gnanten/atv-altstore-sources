@@ -17,11 +17,11 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "4.54.01-20261231.12",
-          "buildVersion": "4.54.01-20261231.12",
-          "date": "2026-12-31T13:51:43Z",
+          "version": "4.54.01-20270101.1",
+          "buildVersion": "4.54.01-20270101.1",
+          "date": "2027-01-01T05:34:05Z",
           "downloadURL": "https://raw.githubusercontent.com/gnanten/atv-altstore-sources/main/YouTube.ipa",
-          "size": 42512221,
+          "size": 42513835,
           "minOSVersion": "17.0"
         }
       ]
